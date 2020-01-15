@@ -20,8 +20,8 @@ when these is done you can either make the following call from the player's init
 
 `[caller,antenna,ring,detecDegree,freq] execVM "customAntenna.sqf";`
 
-caller -> how can hack
-antenna -> source of signal example: uav1
-ring -> furthest possible detection radius, on 25% of this distance you can hack
-detecDegree -> how precise has the player to point the device on the source, currently this number is used on 200% of its input value
-freq -> on which frequency will the antenna "send", this should be between Fmin and Fmax, in future this should allow multiple antennas in the future 
+* caller -> how can hack
+* antenna -> source of signal example: uav1
+* ring -> furthest possible detection radius, on 25% of this distance you can hack
+* detecDegree -> how precise has the player to point the device on the source, currently this number is used on 200% of its input value
+* freq -> on which frequency will the antenna "send", this should be between Fmin and Fmax, in future this should allow multiple antennas in the future 
