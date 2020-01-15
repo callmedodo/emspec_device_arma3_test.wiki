@@ -17,7 +17,9 @@ currently you have to set some variables in the players init:
 `missionNamespace setVariable ["#EM_Progress", 0];//not begun hacking`
 
 when these is done you can either make the following call from the player's init or for example from a trigger
-[caller,antenna,ring,detecDegree,freq] execVM "customAntenna.sqf";
+
+`[caller,antenna,ring,detecDegree,freq] execVM "customAntenna.sqf";`
+
 caller -> how can hack
 antenna -> source of signal example: uav1
 ring -> furthest possible detection radius, on 25% of this distance you can hack
